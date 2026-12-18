@@ -1,0 +1,47 @@
+{
+  "@context": {
+    "ldp": "http://www.w3.org/ns/ldp#",
+    "schema": "http://schema.org/",
+    "fedora": "http://fedora.info/definitions/v4/repository#",
+    "webac": "http://www.w3.org/ns/auth/acl#",
+    "acl": "http://www.w3.org/ns/auth/acl#",
+    "ucdlib": "http://digital.ucdavis.edu/schema#",
+    "ebucore": "http://www.ebu.ch/metadata/ontologies/ebucore#"
+  },
+  "@id": "",
+  "@type": [
+    "schema:Collection"
+  ],
+  "schema:name": "Interview with George Howell",
+  "schema:description": "George Howell founded The Coffee Connection, which grew from a café in Harvard Square into a chain of specialty coffee shops that Starbucks acquired in 1994. He co-founded Cup of Excellence, which recognizes high-quality coffees and connects producers with buyers through auctions. In 2004 he founded George Howell Coffee, a roaster specializing in single-estate coffees.",
+  "schema:publisher": "UC Davis Library, Archives and Special Collections",
+  "schema:sdPublisher": "UC Davis Library, Archives and Special Collections",
+  "schema:inLanguage": "en",
+  "schema:about": [
+    {
+      "@id": "http://id.worldcat.org/fast/1047055"
+    },
+    {
+      "@id": "http://id.worldcat.org/fast/00866301"
+    },
+    {
+      "@id": "http://id.worldcat.org/fast/00866361"
+    },
+    {
+      "@id": "http://id.worldcat.org/fast/02040614"
+    }
+  ],
+  "schema:image": {
+    "@id": "@base:/george-howell-hero.png"
+  },
+  "ucdlib:hasLabel": {
+    "@id": "@base:/labels"
+  },
+  "schema:identifier": [
+    "O-043",
+    "ark:/87293/d3k931h7g"
+  ],
+  "schema:license": {
+    "@id": "http://rightsstatements.org/vocab/InC-NC/1.0/"
+  }
+}
