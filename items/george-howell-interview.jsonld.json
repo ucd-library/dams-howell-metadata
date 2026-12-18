@@ -34,7 +34,6 @@
   "schema:image": {
     "@id": "@base:/george-howell-interview.png"
   },
-  "schema:creator": "George Howell",
   "schema:contributor": "Audrey Russek",
   "schema:contentLocation": "San Diego, California",
   "schema:datePublished": {
