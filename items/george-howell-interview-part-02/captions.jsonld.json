@@ -9,16 +9,5 @@
     "ebucore": "http://www.ebu.ch/metadata/ontologies/ebucore#"
   },
   "@id": "",
-  "@type": [
-    "schema:VideoObject",
-    "schema:MediaObject",
-    "schema:CreativeWork"
-  ],
-  "schema:name": "Interview with George Howell, Part 2",
-  "ebucore:filename": "george-howell-interview-part-02.mp4",
-  "ebucore:hasMimeType": "video/mp4",
-  "schema:position": "2",
-  "schema:caption": {
-    "@id": "@base:../../captions/george-howell-interview-part-02.vtt"
-  }
+  "schema:name": "Captions"
 }

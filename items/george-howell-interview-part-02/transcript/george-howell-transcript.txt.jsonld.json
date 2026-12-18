@@ -10,15 +10,11 @@
   },
   "@id": "",
   "@type": [
-    "schema:VideoObject",
     "schema:MediaObject",
     "schema:CreativeWork"
   ],
-  "schema:name": "Interview with George Howell, Part 3",
-  "ebucore:filename": "george-howell-interview-part-03.mp4",
-  "ebucore:hasMimeType": "video/mp4",
-  "schema:position": "3",
-  "schema:caption": {
-    "@id": "@base:../../captions/george-howell-interview-part-03.vtt"
-  }
+  "schema:name": "Part 2 transcript (English)",
+  "ebucore:filename": "george-howell-transcript.txt",
+  "ebucore:hasMimeType": "text/plain",
+  "schema:inLanguage": "en"
 }
